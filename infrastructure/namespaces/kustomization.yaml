@@ -17,3 +17,4 @@ resources:
   - books.yaml
   - torrent.yaml
   # - job-ops.yaml
+  - home-assistant.yaml
