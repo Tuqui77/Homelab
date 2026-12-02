@@ -3,6 +3,9 @@ kind: Application
 metadata:
   name: job-ops
   namespace: argocd
+  annotations:
+    infra.tomasmerino.com/status: "disabled"
+    infra.tomasmerino.com/reason: "Ended up not using it, it's useless/slow/erratic without and IA API key"
 spec:
   project: default
   source:
