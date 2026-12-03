@@ -197,13 +197,13 @@ data:
             icon: bitmagnet.png
             href: https://bitmagnet.tomasmerino.com
 
-        - Job-Ops:
-            icon: https://jobops.dakheera47.com/docs/img/favicon.png
-            href: https://job-ops.tomasmerino.com
-
         - ShopMGR:
             icon: https://shopmgr.tomasmerino.com/favicon.svg
             href: https://shopmgr.tomasmerino.com
+
+        - Home Assistant:
+            icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/home-assistant.png
+            href: https://homeassistant.tomasmerino.com
 
   widgets.yaml: |
     - search:
