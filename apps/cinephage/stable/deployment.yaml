@@ -41,13 +41,13 @@ spec:
           #   periodSeconds: 30
           #   failureThreshold: 10
           #   timeoutSeconds: 10
-          startupProbe:
-            httpGet:
-              path: /api/health
-              port: 3000
-            failureThreshold: 50
-            periodSeconds: 25
-            timeoutSeconds: 5
+          # startupProbe:
+          #   httpGet:
+          #     path: /api/health
+          #     port: 3000
+          #   failureThreshold: 50
+          #   periodSeconds: 25
+          #   timeoutSeconds: 5
           volumeMounts:
             - mountPath: /config
               name: config
