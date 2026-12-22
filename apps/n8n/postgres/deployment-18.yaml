@@ -24,7 +24,7 @@ spec:
         version: "18"
     spec:
       containers:
-        - image: postgres:18
+        - image: postgres:19
           name: postgres
           resources:
             limits:
