@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: cinephage
-          image: ghcr.io/cinephage/cinephage:0.18.4
+          image: ghcr.io/cinephage/cinephage:0.19.0
           ports:
             - containerPort: 3000
           env:
